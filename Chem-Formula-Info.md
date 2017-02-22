@@ -15,4 +15,4 @@ Calcium/Hardness: 200-400 is okay, 220 is our target adjustment
 Cyanuric acid: 30-100 is okay, 30 is our target adjustment. 
 Salt: 2700-3400 is okay, 3200 is our target adjustment.
 
-I can't figure out how to upload the images directly into this wiki page, so I'm gonna go figure that out and come back here with a link or something.
+The images are located in their own branch of the code repository. I'm not sure if there was a better way to upload them, but hey, this works.
