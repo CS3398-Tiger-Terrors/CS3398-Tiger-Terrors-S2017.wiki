@@ -8,11 +8,17 @@ Other: Only worry about Hardness @100%, conditioner (Cyanuric Acid), and salt
 There is also some sheets I'm attaching with general chemical adjustment info that we can incorporate into the app either now or in the next sprint, the "Understanding the Easy Dosage Chart" could be used as a good guideline for the order we lay things out in (it's in order of adjustment importance), as well as a few examples of how to use the dosage chart.
 
 Also, one of the pages has "Shortened Version of chemical operational parameters". This is basically all of our 'targets'. For now, we can just hard-code in target levels, but it would be nice to later incorporate a way for people to input their own targets. Target summaries:
+
 Chlorine: 1-5ppm is okay, 3 is our adjustment target
+
 pH: 7.4-7.6 is okay, 7.5 is our target adjustment
+
 Alkalinity: 80-120 is okay, 100 is our target adjustment
+
 Calcium/Hardness: 200-400 is okay, 220 is our target adjustment
+
 Cyanuric acid: 30-100 is okay, 30 is our target adjustment. 
+
 Salt: 2700-3400 is okay, 3200 is our target adjustment.
 
 The images are located in their own branch of the code repository. I'm not sure if there was a better way to upload them, but hey, this works.
